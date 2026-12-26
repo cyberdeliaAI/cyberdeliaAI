@@ -1,9 +1,11 @@
-<a href="https://cyberdelia.nl/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cyberdelia-dark.webp">
-    <img src="assets/cyberdelia-light.webp" width="100%" alt="Cyberdelia — Software, images &amp; curiosity. A heron peers into a computer showing a Dutch windmill.">
-  </picture>
-</a>
+<p>
+  <a href="https://cyberdelia.nl/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cyberdelia-dark.webp">
+      <img src="assets/cyberdelia-light.webp" width="100%" alt="Cyberdelia — Software, images &amp; curiosity. A heron peers into a computer showing a Dutch windmill.">
+    </picture>
+  </a>
+</p>
 
 I’m Cyberdelia, an independent developer in the Netherlands. I collect music and make images. Both hobbies have given me a soft spot for metadata.
 
