@@ -1,3 +1,10 @@
+<a href="https://cyberdelia.nl/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cyberdelia-dark.webp">
+    <img src="assets/cyberdelia-light.webp" width="100%" alt="Cyberdelia — Software, images &amp; curiosity. A heron peers into a computer showing a Dutch windmill.">
+  </picture>
+</a>
+
 I’m Cyberdelia, an independent developer in the Netherlands. I collect music and make images. Both hobbies have given me a soft spot for metadata.
 
 **Music** · I built [Tagcast](https://github.com/cyberdeliaAI/tagcast) for my iBroadcast library. I can put on an album, spot a misspelled track title and fix it before the song ends.
