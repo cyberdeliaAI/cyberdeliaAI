@@ -7,14 +7,16 @@
   </a>
 </p>
 
-I’m Cyberdelia, an independent developer in the Netherlands. I collect music and make images. Both hobbies have given me a soft spot for metadata.
+I’m Cyberdelia, an independent developer in the Netherlands. I make free desktop apps, mostly because I needed them myself.
 
-**Music** · I built [Tagcast](https://github.com/cyberdeliaAI/tagcast) for my iBroadcast library. I can put on an album, spot a misspelled track title and fix it before the song ends.
+**Write and plan** · [Kladje](https://kladje.app) is a calm Markdown editor. [Tweeblad](https://tweeblad.app) puts your day on two pages. [Boekblok](https://boekblok.app) turns a manuscript into an ebook. [Draadje](https://draadje.app) is for chatting with AI characters and writing stories.
 
-**Images** · I make the [CyberRealistic models](https://cyberdelia.nl/models) and share my [ComfyUI workflows](https://cyberdelia.nl/workflows). My [metadata node](https://github.com/cyberdeliaAI/comfyui-cyberdelia-metadata) saves the prompt and settings with each image. Later, a few words from the prompt are enough to find it in [CyberHub Desktop](https://github.com/cyberdeliaAI/CyberHub-Desktop-releases).
+**Music** · [Tagcast](https://tagcast.app) plays and tidies up your iBroadcast library. [Tagcast Lite](https://tagcast.app/lite) is only the player. [ibfetch](https://tagcast.app/ibfetch) saves albums and playlists to your computer.
 
-**Writing** · In Dutch, a *kladje* is a rough draft or a scrap of paper. It seemed like a good name for [my Markdown editor](https://github.com/cyberdeliaAI/kladje).
+**Pictures** · [CyberHub Desktop](https://cyberdesktop.app) finds your AI images by their prompt. [Sprokkel](https://sprokkel.app) saves the full-size pictures of a web gallery.
+
+**Websites** · [Sitewick](https://sitewick.app) checks a website and tells you what to fix first.
 
 ---
 
-[All my apps](https://cyberdelia.nl/projects) &nbsp;·&nbsp; [Guides](https://cyberdelia.nl/guides) &nbsp;·&nbsp; [Civitai](https://civitai.com/user/Cyberdelia) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/cyberdelia)
+[All my apps](https://cyberdelia.nl) &nbsp;·&nbsp; Looking for the image models, workflows and ComfyUI nodes? They live at [cyberrealistic.com](https://cyberrealistic.com).
